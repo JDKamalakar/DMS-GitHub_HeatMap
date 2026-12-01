@@ -4,6 +4,7 @@
   "description": "Display GitHub contribution heatmap with color-coded activity levels",
   "category": "utilities",
   "version": "2.2.1",
+  "requires_dms": ">=2.0.0",
   "author": "JDKamalakar",
   "icon": "code",
   "type": "composite",

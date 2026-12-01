@@ -7,6 +7,7 @@ import qs.Widgets
 import qs.Modules.Plugins
 import QtQuick.Layouts
 import QtQuick.Controls
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -339,7 +340,7 @@ PluginComponent {
     }
 
     function showTooltip(text, mouseArea) {
-        // DankTooltipV2 handles all coordinate mapping internally by passing the item
+        // DTooltipV2 handles all coordinate mapping internally by passing the item
         tooltip.show(text, mouseArea);
     }
 
@@ -812,7 +813,7 @@ echo "$body" | jq -c \
                             Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
                         }
 
-                        DankRipple {
+                        DRipple {
                             id: profileRipple
                             rippleColor: Theme.surfaceText
                             cornerRadius: width / 2
@@ -911,7 +912,7 @@ echo "$body" | jq -c \
                             Behavior on radius { NumberAnimation { duration: 150 } }
                         }
 
-                        DankIcon {
+                        DIcon {
                             id: refreshIcon
                             name: root.isLoading ? "cached" : root.iconRefresh
                             size: 20
@@ -939,7 +940,7 @@ echo "$body" | jq -c \
                             }
                         }
 
-                        DankRipple {
+                        DRipple {
                             id: refreshRipple
                             rippleColor: Theme.surfaceText
                             cornerRadius: refreshBg.radius
@@ -1178,7 +1179,7 @@ echo "$body" | jq -c \
 
                             Row {
                                 spacing: Theme.spacingS
-                                DankIcon {
+                                DIcon {
                                     name: root.iconBar
                                     size: 16
                                     color: Theme.primary
@@ -1209,7 +1210,7 @@ echo "$body" | jq -c \
     }
 
     // Single global tooltip instance for the plugin
-    DankTooltipV2 {
+    DTooltipV2 {
         id: tooltip
     }
 }
