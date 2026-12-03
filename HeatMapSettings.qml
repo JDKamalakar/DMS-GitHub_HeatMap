@@ -8,6 +8,7 @@ import qs.Widgets
 import qs.Modules.Plugins
 import qs.Modules.Settings.Widgets
 import qs.Services
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -246,7 +247,7 @@ PluginSettings {
                 Row {
                     spacing: Theme.spacingXS
                     leftPadding: Theme.spacingM
-                    DankIcon {
+                    DIcon {
                         name: "person"
                         size: 16
                         color: Theme.primary
@@ -292,7 +293,7 @@ PluginSettings {
                                 color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                 Layout.alignment: Qt.AlignVCenter
 
-                                DankIcon {
+                                DIcon {
                                     name: "alternate_email"
                                     size: 18
                                     color: Theme.primary
@@ -318,7 +319,7 @@ PluginSettings {
                                 }
                             }
 
-                            DankTextField {
+                            DTextField {
                                 id: usernameInput
                                 Layout.preferredWidth: Math.min(220, parent.width * 0.4)
                                 Layout.alignment: Qt.AlignVCenter
@@ -360,7 +361,7 @@ PluginSettings {
                                 color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                 Layout.alignment: Qt.AlignVCenter
 
-                                DankIcon {
+                                DIcon {
                                     name: "schedule"
                                     size: 18
                                     color: Theme.primary
@@ -386,7 +387,7 @@ PluginSettings {
                                 }
                             }
 
-                            DankTextField {
+                            DTextField {
                                 id: intervalInput
                                 Layout.preferredWidth: Math.min(130, parent.width * 0.3)
                                 Layout.alignment: Qt.AlignVCenter
@@ -412,7 +413,7 @@ PluginSettings {
                 Row {
                     spacing: Theme.spacingXS
                     leftPadding: Theme.spacingM
-                    DankIcon {
+                    DIcon {
                         name: "tune"
                         size: 16
                         color: Theme.primary
@@ -458,7 +459,7 @@ PluginSettings {
                                 Layout.alignment: Qt.AlignVCenter
                                 Behavior on color { ColorAnimation { duration: 150 } }
 
-                                DankIcon {
+                                DIcon {
                                     name: "notifications"
                                     size: 18
                                     color: notifyToggle.checked ? Theme.primary : Theme.surfaceVariantText
@@ -485,7 +486,7 @@ PluginSettings {
                                 }
                             }
 
-                            DankToggle {
+                            DToggle {
                                 id: notifyToggle
                                 Layout.alignment: Qt.AlignVCenter
                                 checked: true
@@ -523,7 +524,7 @@ PluginSettings {
                                 Layout.alignment: Qt.AlignVCenter
                                 Behavior on color { ColorAnimation { duration: 150 } }
 
-                                DankIcon {
+                                DIcon {
                                     name: "palette"
                                     size: 18
                                     color: themeColorToggle.checked ? Theme.primary : Theme.surfaceVariantText
@@ -550,7 +551,7 @@ PluginSettings {
                                 }
                             }
 
-                            DankToggle {
+                            DToggle {
                                 id: themeColorToggle
                                 Layout.alignment: Qt.AlignVCenter
                                 checked: true
@@ -571,7 +572,7 @@ PluginSettings {
                 Row {
                     spacing: Theme.spacingXS
                     leftPadding: Theme.spacingM
-                    DankIcon {
+                    DIcon {
                         name: "dashboard_customize"
                         size: 16
                         color: Theme.primary
@@ -617,7 +618,7 @@ PluginSettings {
                                 color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                 Layout.alignment: Qt.AlignVCenter
 
-                                DankIcon {
+                                DIcon {
                                     name: "grid_view"
                                     size: 18
                                     color: Theme.primary
@@ -643,7 +644,7 @@ PluginSettings {
                                 }
                             }
 
-                            DankDropdown {
+                            DDropdown {
                                 id: displayModeCombo
                                 Layout.preferredWidth: Math.min(180, parent.width * 0.4)
                                 Layout.alignment: Qt.AlignVCenter
@@ -680,7 +681,7 @@ PluginSettings {
                                 color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                 Layout.alignment: Qt.AlignVCenter
 
-                                DankIcon {
+                                DIcon {
                                     name: "calendar_today"
                                     size: 18
                                     color: Theme.primary
@@ -706,7 +707,7 @@ PluginSettings {
                                 }
                             }
 
-                            DankDropdown {
+                            DDropdown {
                                 id: startDayCombo
                                 Layout.preferredWidth: Math.min(180, parent.width * 0.4)
                                 Layout.alignment: Qt.AlignVCenter
@@ -743,7 +744,7 @@ PluginSettings {
                                 Layout.alignment: Qt.AlignVCenter
                                 Behavior on color { ColorAnimation { duration: 150 } }
 
-                                DankIcon {
+                                DIcon {
                                     name: "visibility_off"
                                     size: 18
                                     color: hideDaysToggle.checked ? Theme.primary : Theme.surfaceVariantText
@@ -770,7 +771,7 @@ PluginSettings {
                                 }
                             }
 
-                            DankToggle {
+                            DToggle {
                                 id: hideDaysToggle
                                 Layout.alignment: Qt.AlignVCenter
                                 checked: false
@@ -800,7 +801,7 @@ PluginSettings {
                 Row {
                     spacing: Theme.spacingXS
                     leftPadding: Theme.spacingM
-                    DankIcon {
+                    DIcon {
                         name: "desktop_windows"
                         size: 16
                         color: Theme.primary
@@ -849,7 +850,7 @@ PluginSettings {
                                     color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                     Layout.alignment: Qt.AlignVCenter
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "opacity"
                                         size: 16
                                         color: Theme.primary
@@ -882,14 +883,14 @@ PluginSettings {
                                     Behavior on opacity { NumberAnimation { duration: 150 } }
                                     Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
 
-                                    DankRipple {
+                                    DRipple {
                                         id: opacityRip
                                         anchors.fill: parent
                                         cornerRadius: parent.radius
                                         rippleColor: Theme.primary
                                     }
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "restart_alt"
                                         size: 14
                                         anchors.centerIn: parent
@@ -931,7 +932,7 @@ PluginSettings {
                                 }
                             }
 
-                            DankSlider {
+                            DSlider {
                                 id: desktopOpacitySlider
                                 width: parent.width
                                 minimum: 0
@@ -977,7 +978,7 @@ PluginSettings {
                                     color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                     Layout.alignment: Qt.AlignVCenter
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "grid_on"
                                         size: 16
                                         color: Theme.primary
@@ -1010,14 +1011,14 @@ PluginSettings {
                                     Behavior on opacity { NumberAnimation { duration: 150 } }
                                     Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
 
-                                    DankRipple {
+                                    DRipple {
                                         id: sizeRip
                                         anchors.fill: parent
                                         cornerRadius: parent.radius
                                         rippleColor: Theme.primary
                                     }
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "restart_alt"
                                         size: 14
                                         anchors.centerIn: parent
@@ -1059,7 +1060,7 @@ PluginSettings {
                                 }
                             }
 
-                            DankSlider {
+                            DSlider {
                                 id: desktopSquareSizeSlider
                                 width: parent.width
                                 minimum: 6
@@ -1105,7 +1106,7 @@ PluginSettings {
                                     color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                     Layout.alignment: Qt.AlignVCenter
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "space_bar"
                                         size: 16
                                         color: Theme.primary
@@ -1138,14 +1139,14 @@ PluginSettings {
                                     Behavior on opacity { NumberAnimation { duration: 150 } }
                                     Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
 
-                                    DankRipple {
+                                    DRipple {
                                         id: spacingRip
                                         anchors.fill: parent
                                         cornerRadius: parent.radius
                                         rippleColor: Theme.primary
                                     }
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "restart_alt"
                                         size: 14
                                         anchors.centerIn: parent
@@ -1187,7 +1188,7 @@ PluginSettings {
                                 }
                             }
 
-                            DankSlider {
+                            DSlider {
                                 id: desktopSquareSpacingSlider
                                 width: parent.width
                                 minimum: 1
@@ -1213,7 +1214,7 @@ PluginSettings {
                 Row {
                     spacing: Theme.spacingXS
                     leftPadding: Theme.spacingM
-                    DankIcon {
+                    DIcon {
                         name: "view_compact"
                         size: 16
                         color: Theme.primary
@@ -1259,7 +1260,7 @@ PluginSettings {
                                 color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                 Layout.alignment: Qt.AlignVCenter
 
-                                DankIcon {
+                                DIcon {
                                     name: "grid_view"
                                     size: 18
                                     color: Theme.primary
@@ -1285,7 +1286,7 @@ PluginSettings {
                                 }
                             }
 
-                            DankDropdown {
+                            DDropdown {
                                 id: desktopDisplayModeCombo
                                 Layout.preferredWidth: Math.min(180, parent.width * 0.4)
                                 Layout.alignment: Qt.AlignVCenter
@@ -1322,7 +1323,7 @@ PluginSettings {
                                 color: Qt.rgba(Theme.primary.r, Theme.primary.g, Theme.primary.b, 0.15)
                                 Layout.alignment: Qt.AlignVCenter
 
-                                DankIcon {
+                                DIcon {
                                     name: "calendar_today"
                                     size: 18
                                     color: Theme.primary
@@ -1348,7 +1349,7 @@ PluginSettings {
                                 }
                             }
 
-                            DankDropdown {
+                            DDropdown {
                                 id: desktopStartDayCombo
                                 Layout.preferredWidth: Math.min(180, parent.width * 0.4)
                                 Layout.alignment: Qt.AlignVCenter
@@ -1385,7 +1386,7 @@ PluginSettings {
                                 Layout.alignment: Qt.AlignVCenter
                                 Behavior on color { ColorAnimation { duration: 150 } }
 
-                                DankIcon {
+                                DIcon {
                                     name: "visibility_off"
                                     size: 18
                                     color: desktopHideDaysToggle.checked ? Theme.primary : Theme.surfaceVariantText
@@ -1412,7 +1413,7 @@ PluginSettings {
                                 }
                             }
 
-                            DankToggle {
+                            DToggle {
                                 id: desktopHideDaysToggle
                                 Layout.alignment: Qt.AlignVCenter
                                 checked: false
@@ -1450,7 +1451,7 @@ PluginSettings {
                                 Layout.alignment: Qt.AlignVCenter
                                 Behavior on color { ColorAnimation { duration: 150 } }
 
-                                DankIcon {
+                                DIcon {
                                     name: "palette"
                                     size: 18
                                     color: desktopFollowThemeToggle.checked ? Theme.primary : Theme.surfaceVariantText
@@ -1477,7 +1478,7 @@ PluginSettings {
                                 }
                             }
 
-                            DankToggle {
+                            DToggle {
                                 id: desktopFollowThemeToggle
                                 Layout.alignment: Qt.AlignVCenter
                                 checked: true
@@ -1596,7 +1597,7 @@ PluginSettings {
                     anchors.centerIn: parent
                     spacing: Theme.spacingS
                     
-                    DankIcon {
+                    DIcon {
                         id: saveIcon
                         name: "published_with_changes"
                         size: 20
@@ -1622,7 +1623,7 @@ PluginSettings {
                     }
                 }
 
-                DankRipple {
+                DRipple {
                     id: saveRipple
                     rippleColor: root.hasPendingChanges ? Theme.withAlpha(Theme.primaryText, 0.3) : Theme.surfaceText
                     cornerRadius: root.outerR
@@ -1701,7 +1702,7 @@ PluginSettings {
                         anchors.verticalCenter: parent.verticalCenter
                         spacing: Theme.spacingXS
 
-                        DankIcon {
+                        DIcon {
                             name: "extension"
                             size: 16
                             color: Theme.primary
@@ -1717,7 +1718,7 @@ PluginSettings {
                         }
                     }
 
-                    DankIcon {
+                    DIcon {
                         anchors.right: parent.right
                         anchors.rightMargin: Theme.spacingM
                         anchors.verticalCenter: parent.verticalCenter

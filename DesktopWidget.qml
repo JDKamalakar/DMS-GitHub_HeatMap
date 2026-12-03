@@ -6,6 +6,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 // Desktop surface of the GitHub Heatmap composite plugin.
 DesktopPluginComponent {
@@ -284,7 +285,7 @@ DesktopPluginComponent {
                             Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
                         }
 
-                        DankRipple {
+                        DRipple {
                             id: profileRipple
                             rippleColor: Theme.surfaceText
                             cornerRadius: 21
