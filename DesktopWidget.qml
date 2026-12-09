@@ -212,7 +212,6 @@ DesktopPluginComponent {
         id: widgetBlur
         targetWindow: root.QsWindow ? root.QsWindow.window : null
         blurEnabled: true
-        surfaceColor: "transparent"
         blurX: mainContainer.x
         blurY: mainContainer.y
         blurWidth: mainContainer.width
