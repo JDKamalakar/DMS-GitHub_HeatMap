@@ -23,7 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - **Segmented Settings UI**: Redesigned `HeatMapSettings.qml` with a modern segmented card layout, categorized preference groups (`outerR` & `innerR` radius tokens), icon badges, and smooth animations.
-- **Native DMS Controls**: Adopted `DankDropdown` across all settings selector inputs for seamless integration with DMS themes and popups.
+- **Native DMS Controls**: Adopted `DDropdown` across all settings selector inputs for seamless integration with DMS themes and popups.
 - **Explicit Runtime Dependencies**: Declared `bash`, `curl`, `jq`, `coreutils`, `libnotify`, and `xdg-utils` in `plugin.json` for package managers and plugin registry manifests.
 - **Automated Release Workflow**: Added GitHub Actions workflow (`.github/release.yml`) to automatically package `.tar.gz` release archives and draft GitHub releases on version bumps.
 - **Privacy & Host Disclosure**: Added explicit third-party API data source disclosure (`github-contributions-api.jogruber.de`) in `README.md`.
@@ -76,6 +76,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.0.0] - 2026-04-12
 
 ### Added
-- Initial revived release for Dank Material Shell.
-- 7-day pill preview for Dank Bar.
+- Initial revived release for DMS.
+- 7-day pill preview for Bar.
 - Popout contribution calendar with dark GitHub contribution palette and DMS theme following support.
